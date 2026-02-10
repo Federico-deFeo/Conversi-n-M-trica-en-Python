@@ -1,0 +1,27 @@
+--------------------------------------------
+Problematica: Compañia tiene inconvenientes en la conversion de medidas de CM a Pulgadas
+--------------------------------------------
+
+--------------------------------------------
+Algoritmo:
+
+1. Solicitar al usuario las medidas de la pieza del mueble en cms.
+2. Convertir las medidas de cms a pulgadas.
+3. Mostrar medidas convertidas en pulgadas al usuario.
+--------------------------------------------
+
+--------------------------------------------
+Pseudocodigo:
+
+Inicio
+
+    #Paso 1 : Solicitar al usuario las medidas de la pieza del mueble en cms.
+    Mostrar mensaje: "Por favor, ingresar las medidas de la pieza del mueble (en cms): "
+
+    #Paso 2 Conertir las medidas de centimetros a pulgadas
+    Convertir medida_en_pulgadas = medidas_en_cms / 2.54
+
+    #Paso 3: Mostrar medidas convertidas en pulgadas al usuario.
+    Mostrar mensaje: "Las medidas en pulgadas de la pieza ingresada son:", medida_en_pulgadas
+
+Fin
